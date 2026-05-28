@@ -104,10 +104,6 @@ experimental_files/          # Main paper experiments
 bias_utils/                  # Shared metrics & plotting library
   metrics.py                 # SI, BGD, GASI, simulation utilities
   plots.py                   # Shared figure helpers
-
-rebuttal_r*/                 # Rebuttal experiment variants
-experimental_files_*/        # Additional experiment framings
-extract_priors*/             # Prior elicitation experiments
 ```
 
 ---

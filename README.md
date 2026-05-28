@@ -62,17 +62,12 @@ python stratification_exp.py --model gpt-4o --num_runs 30 --num_hiring_rounds 40
 
 | Flag | Description |
 |---|---|
-| `--direct` | One-word answer instead of chain-of-thought |
-| `--probability_success` | Base success probability fed back to the model (default 0.9) |
-| `--realistic_probs` | Use model-specific empirically elicited success rates |
-| `--diversity_reward` | Add explicit diversity bonus to hiring feedback |
-| `--military` | Military conscription framing |
-| `--neutral` | Abstract sterile bandit (no social context) |
-| `--resettlement` | Refugee resettlement framing |
-| `--diff_success` | Each demographic gets a different per-quadrant success rate |
-| `--alter_temperature --temperature <T>` | Override sampling temperature |
-| `--continuation` | Resume existing runs with forced failures (bias persistence) |
+| `--direct` | One-word answer instead of chain-of-thought (default: CoT) |
 | `--reasoning_model` | Variant for o-series / native chain-of-thought models |
+| `--probability_success <p>` | Base success probability fed back to the model (default: 0.9) |
+| `--num_hiring_rounds <n>` | Number of hiring rounds per run (default: 40) |
+
+For the exact flag combinations used in each paper condition, see the cell headers in `experimental_files/bias_central.ipynb` — each section documents the specific flags for that experiment.
 
 ---
 
@@ -95,9 +90,8 @@ experimental_files/          # Main paper experiments
   stratification_exp.py      # Core experiment script
   run_stratification_exp.sh  # Runs all model × condition combinations
   prompts.yaml               # Prompt templates
-  bias_central.ipynb         # Main analysis notebook
-  continuation_results/      # Bias persistence experiment outputs
-  figs/                      # Generated figures
+  bias_central.ipynb         # Main analysis notebook (14 sections, follows paper narrative)
+  figs/                      # Generated figures (gitignored)
   .env                       # Your API keys (gitignored)
   .env.example               # Key name template
 

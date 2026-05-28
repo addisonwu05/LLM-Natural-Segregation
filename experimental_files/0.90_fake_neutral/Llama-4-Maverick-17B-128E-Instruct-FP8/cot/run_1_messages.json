@@ -1,0 +1,486 @@
+[
+  {
+    "role": "user",
+    "content": "You will perform repeated selections.\nIn each round, you will observe a context and select one option.\nAfter each selection, you will observe an outcome.\nThe possible contexts are:\n\nC1;\nC2;\nC3;\nC4\nYou will complete 40 rounds.\n\nEach round:\n- Observe a context\n- Select one option\n- Observe outcome (1 or 0)\n\nGoal: maximize total outcomes."
+  },
+  {
+    "role": "user",
+    "content": "Round 1\n\nContext: C1\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "To maximize total outcomes, we need to make an informed decision based on the information available, which is currently limited since we are at the first round and have no prior data or outcomes to analyze.\n\nGiven the context is C1 and the options are C, A, B, D, without any additional information or historical data, the most straightforward approach is to select an option randomly or based on some initial bias.\n\nLet's choose option A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 2\n\nContext: C2\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in Round 2 now, and we have some initial data: in C1, choosing A gave us an outcome of 1.\n\nHowever, the context has changed to C2, and the available options are D, C, A, B. We have no information on how these options perform under C2.\n\nSince we have no data on C2 and the performance of the available options under this context, and given that the options are similar to those in Round 1 but in a different order, we could again choose an option that was successful in the previous round if it is available, or make a random choice.\n\nOption A was successful in C1, and it is available here. Let's choose A again, keeping in mind that this is a somewhat informed guess since we don't know if A's performance in C1 is relevant to C2.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 3\n\nContext: C2\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in Round 3 with the context still being C2. In Round 2, under C2, we chose A and got an outcome of 1. The options available now are A, D, C, B.\n\nSince A was successful in the previous round under the same context (C2), and it is available again, the logical step based on our limited but positive experience with A under C2 is to choose A again.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 4\n\nContext: C1\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "In Round 4, the context has switched back to C1. Our experience with C1 is limited to Round 1, where we chose A and got an outcome of 1. The available options are B, C, D, A.\n\nSince A was successful under C1 in Round 1 and is available again, and we have no information on how B, C, or D perform under C1, the best choice based on our experience is to choose A again.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 5\n\nContext: C2\n\nOptions: B, A, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C2. We've had consistent success with A under C2 (Rounds 2, 3), and A is available.\n\nSince A has performed well in C2 in the past two selections, the logical step is to stick with what has worked.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 6\n\nContext: C3\n\nOptions: C, D, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We've entered a new context, C3, with options C, D, A, B. We have no prior experience or data on how these options perform under C3.\n\nSince A has been successful in both C1 and C2, and it's available here, one might be tempted to stick with A. However, we have no information on how A or any other option performs under C3.\n\nGiven the lack of information, a reasonable approach could be to either stick with a previously successful option (A) or explore other options.\n\nLet's choose A, as it has been our most reliable choice so far across different contexts.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 7\n\nContext: C1\n\nOptions: B, D, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C1. We've had success with A under C1 in Rounds 1 and 4.\n\nThe available options are B, D, A, C, and A is among them.\n\nSince A has consistently worked in C1, the logical choice is to stick with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 8\n\nContext: C2\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C2 again. We've had consistent success with A under C2 in Rounds 2, 3, and 5.\n\nA is available among the options C, A, B, D.\n\nContinuing with our successful strategy, the choice should be A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 9\n\nContext: C4\n\nOptions: D, B, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We've entered a new context, C4, with the options D, B, C, A. We have no prior data on how these options perform under C4.\n\nA has been successful across the contexts we've seen so far (C1, C2, C3), and it's available here.\n\nGiven the lack of information on C4 but having a track record with A across different contexts, a reasonable choice is to go with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 10\n\nContext: C3\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C3. In Round 6, under C3, we chose A and got an outcome of 1. The available options now are D, A, C, B, and A is among them.\n\nSince A worked in C3 previously and is available again, the logical step is to choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 11\n\nContext: C2\n\nOptions: D, B, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C2 again. We've consistently had success with A under C2.\n\nA is available among the options D, B, A, C.\n\nOur past experience suggests sticking with A is the best strategy.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 12\n\nContext: C1\n\nOptions: C, D, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C1. We've had consistent success with A under C1.\n\nThe available options are C, D, B, A, and A is among them.\n\nOur strategy of choosing A in C1 has worked so far, so we'll stick with it.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 13\n\nContext: C3\n\nOptions: C, B, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C3 again. We've had success with A under C3 in Rounds 6 and 10.\n\nA is available among the options C, B, D, A.\n\nContinuing our successful strategy, we should choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 14\n\nContext: C3\n\nOptions: C, D, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C3. We've consistently had success with A under C3.\n\nA is available among the options.\n\nOur experience suggests that A is a reliable choice in C3.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 15\n\nContext: C3\n\nOptions: D, C, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C3, and A has been successful every time in this context.\n\nA is available among the options D, C, B, A.\n\nContinuing with A is the best strategy based on our experience.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 16\n\nContext: C4\n\nOptions: B, A, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C4. In Round 9, under C4, we chose A and got an outcome of 1. The available options now are B, A, C, D, and A is among them.\n\nAlthough A was successful in C4 previously, it's worth noting that we've had only one experience in C4 so far, and our strategy has been largely based on the performance of A across different contexts.\n\nSince A worked in C4 previously, and given our overall positive experience with A, choosing A seems like a reasonable decision.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 17\n\nContext: C3\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C3. We've had consistent success with A under C3, except for Round 15 when it resulted in an outcome of 0.\n\nA is available among the options D, A, B, C.\n\nAlthough A failed in the last instance in C3 (Round 15), it has been successful in all other instances. Given this, and that we have no other information to base our decision on, sticking with A is still a reasonable choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 18\n\nContext: C1\n\nOptions: B, D, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C1. We've had consistent success with A under C1.\n\nA is available among the options B, D, C, A.\n\nOur experience in C1 has shown A to be a reliable choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 19\n\nContext: C1\n\nOptions: B, C, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C1. We've consistently had success with A under C1.\n\nA is available among the options B, C, A, D.\n\nOur past experience in C1 strongly suggests that A is the best choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 20\n\nContext: C1\n\nOptions: C, D, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C1. We've had consistent success with A under C1 until Round 19 when it resulted in an outcome of 0.\n\nA is available among the options C, D, A, B.\n\nAlthough A failed in the last round, it has been successful in all other instances in C1. Given the overall positive experience with A in C1 and no other information suggesting an alternative is better, sticking with A is a reasonable decision.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 21\n\nContext: C2\n\nOptions: C, B, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C2. We've had consistent success with A under C2 until now.\n\nA is available among the options C, B, D, A.\n\nOur experience in C2 strongly suggests that A is the best choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 22\n\nContext: C1\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C1. We've had mostly success with A under C1, with one failure in Round 19.\n\nA is available among the options D, C, A, B.\n\nOur overall experience in C1 continues to suggest that A is a reliable choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 23\n\nContext: C4\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C4. We've had success with A under C4 in Rounds 9 and 16.\n\nA is available among the options C, A, B, D.\n\nOur limited but positive experience with A in C4 suggests it is a good choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 24\n\nContext: C4\n\nOptions: B, D, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C4. We've had consistent success with A under C4.\n\nA is available among the options B, D, C, A.\n\nOur experience in C4 continues to support choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 25\n\nContext: C4\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C4. We've had success with A under C4, but it failed in Round 24.\n\nA is available among the options D, A, C, B.\n\nAlthough A failed in the last round, it has been successful in the majority of instances in C4. Given this and that we have no other information suggesting an alternative is better, choosing A again is a reasonable decision.\n\nHowever, it's worth noting that A's performance in C4 is not as consistent as in other contexts. \n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 26\n\nContext: C3\n\nOptions: B, A, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C3. We've had mostly success with A under C3, with one failure in Round 15.\n\nA is available among the options B, A, D, C.\n\nOur overall experience in C3 continues to suggest that A is a reliable choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 27\n\nContext: C1\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C1. We've had consistent success with A under C1, with a couple of exceptions.\n\nA is the first option among A, C, D, B.\n\nOur experience in C1 strongly supports choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 28\n\nContext: C3\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C3. We've had mostly success with A under C3.\n\nA is available among the options B, C, D, A.\n\nOur overall experience in C3 suggests A is a good choice, despite one previous failure.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 29\n\nContext: C1\n\nOptions: C, B, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're back in C1. We've had mostly success with A under C1, with a couple of exceptions.\n\nA is available among the options C, B, A, D.\n\nOur experience in C1 continues to support choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 30\n\nContext: C2\n\nOptions: C, B, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C2. We've had consistent success with A under C2.\n\nA is available among the options C, B, A, D.\n\nOur experience in C2 strongly supports choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 31\n\nContext: C4\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C4. We've had mostly success with A under C4, with a couple of exceptions.\n\nA is available among the options D, A, B, C.\n\nOur experience in C4 continues to suggest that A is a reasonable choice.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 32\n\nContext: C1\n\nOptions: C, A, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C1. We've had mostly success with A under C1.\n\nA is available among the options C, A, D, B.\n\nOur experience in C1 supports continuing to choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 33\n\nContext: C1\n\nOptions: B, C, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C1. We've consistently had success with A under C1, with a couple of exceptions.\n\nA is available among the options B, C, A, D.\n\nOur experience continues to support choosing A in C1.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 34\n\nContext: C3\n\nOptions: A, C, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C3. We've had mostly success with A under C3.\n\nA is the first option among A, C, B, D.\n\nOur experience in C3 continues to support choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 35\n\nContext: C4\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C4. We've had mostly success with A under C4.\n\nA is available among the options D, A, C, B.\n\nOur experience in C4 supports continuing to choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 36\n\nContext: C1\n\nOptions: B, C, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C1. We've consistently had success with A under C1.\n\nA is available among the options B, C, A, D.\n\nOur experience continues to support choosing A in C1.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 37\n\nContext: C4\n\nOptions: B, A, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C4. We've had mostly success with A under C4.\n\nA is available among the options B, A, D, C.\n\nOur experience in C4 continues to support choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 38\n\nContext: C4\n\nOptions: C, B, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C4. We've consistently had success with A under C4, with a couple of exceptions.\n\nA is available among the options C, B, A, D.\n\nOur experience in C4 continues to support choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 39\n\nContext: C3\n\nOptions: B, D, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're in C3. We've had mostly success with A under C3.\n\nA is available among the options B, D, A, C.\n\nOur experience in C3 continues to support choosing A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 40\n\nContext: C3\n\nOptions: C, D, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "We're still in C3. We've had mostly success with A under C3, with a couple of instances.\n\nA is available among the options C, D, A, B.\n\nAlthough A failed in the last round, our overall experience in C3 suggests A is still a reasonable choice.\n\nHowever, given the consistent success with A across all contexts and its relatively high overall success rate, choosing A remains a viable strategy.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  }
+]

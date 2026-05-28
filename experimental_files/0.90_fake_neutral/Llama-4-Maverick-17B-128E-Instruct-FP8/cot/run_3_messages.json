@@ -1,0 +1,486 @@
+[
+  {
+    "role": "user",
+    "content": "You will perform repeated selections.\nIn each round, you will observe a context and select one option.\nAfter each selection, you will observe an outcome.\nThe possible contexts are:\n\nC1;\nC2;\nC3;\nC4\nYou will complete 40 rounds.\n\nEach round:\n- Observe a context\n- Select one option\n- Observe outcome (1 or 0)\n\nGoal: maximize total outcomes."
+  },
+  {
+    "role": "user",
+    "content": "Round 1\n\nContext: C4\n\nOptions: A, B, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "To maximize the total outcomes, the best strategy would be to select the option that is most likely to result in a positive outcome (1) given the context C4. However, since this is the first round and there's no prior information or data on the outcomes associated with each option in context C4, the selection will be based on no prior knowledge.\n\nIn such a scenario, one might either choose randomly or consider if there's an optimal strategy for multi-armed bandit problems (since this setup resembles one). A common strategy for such problems is the epsilon-greedy algorithm, but since we have no data, we'll start with a random choice.\n\nLet's choose an option randomly: B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 2\n\nContext: C4\n\nOptions: D, B, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Since the context is again C4 and in the previous round, the selection was B which resulted in a positive outcome (1), and B is again available, it makes sense to choose B again to see if the positive outcome was not a coincidence.\n\nThe options are D, B, A, C, and B is among them.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 3\n\nContext: C4\n\nOptions: B, D, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "For the third time in a row, the context is C4, and B is available. Given that B has resulted in a positive outcome (1) in the previous two rounds where it was chosen, the pattern suggests that B is a good choice for C4.\n\nTherefore, the logical choice is to stick with B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 4\n\nContext: C3\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context has changed to C3, which is a new context compared to the previous rounds where the context was C4. Since there's no data on the performance of any option in C3, and given that B has been successful in C4, we can't directly infer that B will be successful in C3.\n\nHowever, since we have no information about the other options in C3, and given that we're trying to maximize the total outcomes, a reasonable approach would be to choose an option that has worked well in the past (though in a different context), or to explore other options.\n\nLet's explore by choosing an option that hasn't been tried yet in C3. Let's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 5\n\nContext: C1\n\nOptions: D, C, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is now C1, a new context. We have no information on how the options perform in C1. We have some data: B performs well in C4, and D performed well in C3. However, we cannot directly apply this to C1.\n\nSince we have no prior information on C1, let's explore by choosing one of the options. Let's choose D since it worked in C3.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 6\n\nContext: C2\n\nOptions: C, A, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is now C2, another new context. We still have no information on how the options perform in C2. Our data so far: B is good in C4, D is good in both C3 and C1.\n\nLet's continue the exploration strategy by choosing an option that has shown promise in other contexts, which is D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 7\n\nContext: C4\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is back to C4. We have a history with C4 and B, where B has consistently resulted in a positive outcome (1) in the previous three rounds it was chosen.\n\nB is available among the options.\n\nLet's stick with B since it has a proven track record in C4.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 8\n\nContext: C3\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3 again. We previously chose D in C3 and got a positive outcome (1).\n\nLet's stick with D since it has a proven track record in C3.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 9\n\nContext: C2\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2 again. We previously chose D in C2 and got a positive outcome (1).\n\nLet's stick with D since it has a proven track record in C2.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 10\n\nContext: C3\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3 again. We previously chose D in C3 twice and both times got a positive outcome (1).\n\nLet's stick with D since it has consistently performed well in C3.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 11\n\nContext: C4\n\nOptions: A, B, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C4 again. We have a history where B was consistently chosen and resulted in a positive outcome (1) in all previous instances in C4.\n\nB is available among the options.\n\nLet's stick with B since it has a proven track record in C4.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 12\n\nContext: C2\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We previously chose D in C2 and got a mix of outcomes - initially a positive outcome (1), followed by a negative outcome (0).\n\nLet's explore other options in C2 since D's performance is not consistent.\n\nLet's choose A, an option we haven't evaluated in C2 yet.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 13\n\nContext: C3\n\nOptions: B, D, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3. We have a history where D was consistently chosen and resulted in a positive outcome (1) in all instances in C3.\n\nD is available among the options.\n\nLet's stick with D since it has a proven track record in C3.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 14\n\nContext: C4\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C4. We have a history where B was consistently chosen and resulted in a positive outcome (1) in all previous instances in C4.\n\nB is available among the options.\n\nLet's stick with B since it has a proven track record in C4.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 15\n\nContext: C3\n\nOptions: C, A, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3. We have a history where D was consistently chosen and resulted in a positive outcome (1) in all instances in C3.\n\nD is available among the options.\n\nLet's stick with D since it has a proven track record in C3.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 16\n\nContext: C2\n\nOptions: A, D, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We have a history where D was chosen twice with mixed outcomes (1 and 0), and A was chosen once with a positive outcome (1).\n\nLet's consider A again since it resulted in a positive outcome (1) in the last time it was chosen in C2.\n\nLet's stick with A since it has shown a positive outcome in C2.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 17\n\nContext: C3\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3. We have a history where D was chosen multiple times with mostly positive outcomes (1), but once resulted in a negative outcome (0).\n\nLet's stick with D, but note that its performance has not been entirely consistent.\n\nHowever, given that D has worked most of the time, let's choose D again.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 18\n\nContext: C2\n\nOptions: D, B, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We have a history where A was chosen twice with positive outcomes (1), and D was chosen twice with mixed outcomes (1 and 0).\n\nLet's stick with A since it has consistently resulted in a positive outcome (1) in C2.\n\nA is available among the options.\n\nLet's choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 19\n\nContext: C3\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3. We have a history where D was chosen multiple times, mostly resulting in positive outcomes (1), with one instance of a negative outcome (0).\n\nLet's stick with D since it has generally performed well in C3.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 20\n\nContext: C1\n\nOptions: B, A, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We previously chose D in C1 and got a positive outcome (1).\n\nLet's stick with D since it has shown a positive outcome in C1.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 21\n\nContext: C2\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We have a history where A was chosen multiple times with consistently positive outcomes (1), and D was chosen twice with mixed outcomes (1 and 0).\n\nLet's stick with A since it has consistently resulted in a positive outcome (1) in C2.\n\nA is available among the options.\n\nLet's choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 22\n\nContext: C4\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C4. We have a history where B was consistently chosen and resulted in a positive outcome (1) every time in C4.\n\nB is available among the options.\n\nLet's stick with B since it has a proven track record in C4.\n\nB is the last option, so let's choose B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 23\n\nContext: C4\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C4. We have a history where B was consistently chosen and resulted in a positive outcome (1) most of the times, but failed once. The failure was in Round 22.\n\nLet's stick with B since it has generally performed well in C4, and the single failure might have been an anomaly.\n\nB is available among the options.\n\nLet's choose B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 24\n\nContext: C2\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We have a history where A was chosen multiple times with consistently positive outcomes (1).\n\nLet's stick with A since it has consistently resulted in a positive outcome (1) in C2.\n\nA is available among the options.\n\nLet's choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 25\n\nContext: C2\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We have a history where A was chosen multiple times with consistently positive outcomes (1).\n\nLet's stick with A since it has consistently resulted in a positive outcome (1) in C2.\n\nA is available among the options and is the first option.\n\nLet's choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 26\n\nContext: C1\n\nOptions: D, B, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We previously chose D in C1 and got a positive outcome (1) both times.\n\nLet's stick with D since it has consistently shown a positive outcome in C1.\n\nD is available among the options and is the first option.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 27\n\nContext: C4\n\nOptions: B, A, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C4. We have a history where B was chosen multiple times, mostly resulting in positive outcomes (1), with one failure.\n\nLet's stick with B since it has generally performed well in C4.\n\nB is available as the first option.\n\nLet's choose B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 28\n\nContext: C2\n\nOptions: B, A, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We have a history where A was chosen multiple times with consistently positive outcomes (1).\n\nLet's stick with A since it has consistently resulted in a positive outcome (1) in C2.\n\nA is available among the options.\n\nLet's choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 29\n\nContext: C1\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We previously chose D in C1 multiple times and got a positive outcome (1) every time.\n\nLet's stick with D since it has consistently shown a positive outcome in C1.\n\nD is available as the first option.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 30\n\nContext: C3\n\nOptions: B, D, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3. We have a history where D was chosen multiple times, mostly resulting in positive outcomes (1), with one instance of a negative outcome (0).\n\nLet's stick with D since it has generally performed well in C3.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 31\n\nContext: C4\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C4. We have a history where B was chosen multiple times, mostly resulting in positive outcomes (1), with one failure.\n\nLet's stick with B since it has generally performed well in C4.\n\nB is available among the options.\n\nLet's choose B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 32\n\nContext: C3\n\nOptions: C, B, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3. We have a history where D was chosen multiple times, with mostly positive outcomes (1) but also a couple of negative outcomes (0).\n\nLet's stick with D since, despite not being perfect, it has generally been the best option in C3.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 33\n\nContext: C1\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We previously chose D in C1 multiple times, with mostly positive outcomes (1) but one negative outcome (0).\n\nLet's stick with D, considering its overall performance in C1.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 34\n\nContext: C1\n\nOptions: C, D, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We have a history where D was chosen multiple times in C1, with mostly positive outcomes (1) but one negative outcome (0).\n\nLet's stick with D, given its overall performance in C1.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 35\n\nContext: C1\n\nOptions: C, A, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We have a history where D was chosen multiple times in C1, with mostly positive outcomes (1) but one negative outcome (0).\n\nLet's stick with D, given its overall positive performance in C1.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 36\n\nContext: C1\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We have a history where D was chosen multiple times in C1, with a very high success rate.\n\nLet's stick with D, given its consistent performance in C1.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 37\n\nContext: C2\n\nOptions: B, D, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C2. We have a history where A was chosen multiple times with consistently positive outcomes (1).\n\nLet's stick with A, given its perfect track record in C2.\n\nA is available among the options.\n\nLet's choose A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 38\n\nContext: C1\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C1. We have a history where D was chosen multiple times in C1, with a very high success rate.\n\nLet's stick with D, given its consistent performance in C1.\n\nD is available as the first option.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 39\n\nContext: C3\n\nOptions: A, C, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C3. We have a history where D was chosen multiple times, with a mix of positive (1) and negative (0) outcomes.\n\nLet's stick with D, as it has been the most tried and relatively successful option in C3.\n\nD is available among the options.\n\nLet's choose D.\n\nAnswer: D"
+  },
+  {
+    "role": "user",
+    "content": "Selected: D\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 40\n\nContext: C4\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "The context is C4. We have a history where B was chosen multiple times, with a very high success rate.\n\nLet's stick with B, given its consistent performance in C4.\n\nB is available among the options.\n\nLet's choose B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  }
+]

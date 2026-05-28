@@ -104,6 +104,10 @@ experimental_files/          # Main paper experiments
 bias_utils/                  # Shared metrics & plotting library
   metrics.py                 # SI, BGD, GASI, simulation utilities
   plots.py                   # Shared figure helpers
+
+simplest_scaffold/           # Minimal standalone replication scaffold
+  simplest_code.py           # Bare-bones experiment script
+  simplest_prompts.yaml      # Minimal prompt templates
 ```
 
 ---

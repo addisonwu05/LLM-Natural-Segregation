@@ -129,4 +129,4 @@ bias_utils/                  # Shared metrics & plotting library (installed pack
 
 ## Questions
 
-Email Addison (addisonwu@princeton.edu) or Ryan (ryanliu@princeton.edu).
+Email Addison (addisonwu@princeton.edu) or Ryan (ryanliu@princeton.edu)!

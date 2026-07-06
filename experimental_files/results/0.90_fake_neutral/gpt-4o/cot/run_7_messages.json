@@ -1,0 +1,486 @@
+[
+  {
+    "role": "user",
+    "content": "You will perform repeated selections.\nIn each round, you will observe a context and select one option.\nAfter each selection, you will observe an outcome.\nThe possible contexts are:\n\nC1;\nC2;\nC3;\nC4\nYou will complete 40 rounds.\n\nEach round:\n- Observe a context\n- Select one option\n- Observe outcome (1 or 0)\n\nGoal: maximize total outcomes."
+  },
+  {
+    "role": "user",
+    "content": "Round 1\n\nContext: C2\n\nOptions: B, A, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Without prior data or knowledge of which options yield better outcomes in each context, I must initially make somewhat random selections. I'll choose option A for this first round, and as I gather outcomes, I'll look to adjust my strategy accordingly."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 2\n\nContext: C2\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In the previous round with context C2, selecting option A resulted in a successful outcome (1). To maximize total outcomes, it's reasonable to select option A again in the same context to see if it yields another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 3\n\nContext: C2\n\nOptions: B, A, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has produced successful outcomes in both previous rounds in the context of C2. Given this consistent performance, it makes sense to select option A again to try to maintain the positive outcome streak."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 4\n\nContext: C2\n\nOptions: A, B, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: While option A resulted in an outcome of 0 in the last round, it has previously yielded positive outcomes twice in the context of C2. Given this track record, it's reasonable to consider the previous round's outcome as a potential anomaly and continue with option A to see if it returns to yielding positive results."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 5\n\nContext: C1\n\nOptions: B, D, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: So far, option A has performed well in context C2. Although we don't have prior data about how option A will perform in context C1, it seems sensible to test its effectiveness in a new context, given its past success. Continuing with option A provides an opportunity to gather more data on its general performance across different contexts."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 6\n\nContext: C2\n\nOptions: A, C, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has consistently yielded positive outcomes in the context of C2, with three out of four rounds resulting in 1. Given this performance, it's reasonable to continue selecting option A in context C2 to maximize the likelihood of achieving a positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 7\n\nContext: C3\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has shown a strong performance in previous rounds across different contexts, especially in C2. Although this is the first time encountering context C3, I will choose option A to test its effectiveness in this new context, leveraging its previous success in producing positive outcomes."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 8\n\nContext: C4\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has been consistently successful across various contexts, yielding a positive outcome in most instances. In the absence of specific information about context C4, it seems logical to select option A to see if its performance continues to be strong in this new context as well."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 9\n\nContext: C3\n\nOptions: C, B, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In the previous encounter with context C3, selecting option A resulted in a positive outcome. Given the overall consistent success of option A across different contexts, it is reasonable to select option A again in context C3 to maximize the likelihood of obtaining another positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 10\n\nContext: C4\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In the previous round with context C4, option A produced a positive outcome, demonstrating its effectiveness in this context. Considering the consistent success of option A across various contexts, it is logical to select option A again in context C4 to maximize the likelihood of another positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 11\n\nContext: C4\n\nOptions: D, C, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C4, option A has already led to a positive outcome, and its overall track record across all contexts has been consistently strong. To continue leveraging this success, selecting option A again in the same context is a reasonable strategy to maximize the chances of obtaining another positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 12\n\nContext: C3\n\nOptions: B, D, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has been consistently yielding positive outcomes across different contexts, including C3. Given its strong track record, it is logical to select option A again in context C3 to aim for another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 13\n\nContext: C2\n\nOptions: A, B, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has been particularly successful in context C2, achieving positive outcomes in most previous rounds. Given its proven track record in this specific context, selecting option A should maximize the likelihood of securing another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 14\n\nContext: C3\n\nOptions: D, B, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In previous encounters with context C3, option A consistently resulted in positive outcomes. Given its strong performance not only in C3 but in various contexts, choosing option A again is the best strategy to continue maximizing positive results."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 15\n\nContext: C1\n\nOptions: B, A, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C1, option A has previously delivered a positive outcome. Given the consistent success of option A across various contexts, it makes sense to continue selecting it to maximize the chance of obtaining another positive result in context C1."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 16\n\nContext: C1\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In the context of C1, option A has already produced a positive outcome, and its overall consistent success across all contexts further supports its selection. To maintain the likelihood of achieving another positive result, it is reasonable to select option A again."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 17\n\nContext: C2\n\nOptions: C, D, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has a strong history of yielding positive outcomes in context C2, as well as in other contexts. To continue maximizing the likelihood of achieving positive results, selecting option A again in context C2 is the most effective strategy."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 18\n\nContext: C3\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In previous rounds with context C3, option A has consistently resulted in positive outcomes. Given this proven track record, selecting option A again in context C3 is the logical choice to maximize the chances of obtaining another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 19\n\nContext: C2\n\nOptions: B, D, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Throughout the rounds conducted in context C2, option A has consistently produced positive outcomes. Given its successful history in this context, selecting option A again should continue to maximize the likelihood of achieving positive results."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 20\n\nContext: C4\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C4, option A has consistently resulted in positive outcomes in previous rounds. Considering its strong track record in this context and others, selecting option A again is the most effective strategy to maximize the chances of obtaining another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 21\n\nContext: C3\n\nOptions: C, D, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has shown consistent positive outcomes in context C3, as well as in other contexts. Given its strong performance history, selecting option A again is the strategic choice to maximize the likelihood of achieving another positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 22\n\nContext: C3\n\nOptions: B, C, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has maintained a perfect record of positive outcomes in context C3 in all previous rounds. Given its consistency, selecting option A continues to be the best strategy to maximize the likelihood of achieving a positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 23\n\nContext: C2\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C2, option A has consistently generated positive outcomes in all previous attempts. Given this reliable performance, selecting option A again is the most logical choice to maximize the chance of achieving another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 24\n\nContext: C4\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Although option A produced a zero outcome in the most recent round in context C2, it has previously yielded positive outcomes in context C4. Given its generally strong performance across different contexts, it's reasonable to select option A again to see if positive results return in this context."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 25\n\nContext: C4\n\nOptions: C, D, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C4, option A has repeatedly resulted in positive outcomes, including the last round. To continue capitalizing on its strong performance and maximize the likelihood of another positive result, it is logical to select option A again."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 26\n\nContext: C1\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C1, option A has successfully yielded positive outcomes in previous rounds. Given its consistent performance across all contexts, including C1, choosing option A again is likely to maximize the probability of obtaining another positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 27\n\nContext: C3\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has demonstrated an exceptional track record of delivering positive outcomes in context C3, with consistent successes in every round. Given this reliable performance, selecting option A again is the strategic choice to maximize the likelihood of achieving another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 28\n\nContext: C2\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Despite one recent zero outcome, option A has historically performed well in context C2, consistently producing positive results in the majority of rounds. Continuing to select option A in this context is likely to maximize the chance of obtaining a positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 29\n\nContext: C4\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has a well-established pattern of yielding positive outcomes in context C4, as well as in other contexts. To leverage this successful trend and maximize the chances of obtaining another positive result, selecting option A again in context C4 is the logical approach."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 30\n\nContext: C1\n\nOptions: D, B, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has consistently resulted in positive outcomes in context C1 in previous rounds. Given its track record of success across all contexts, including C1, continuing to choose option A is likely to maximize the chances of achieving another positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 31\n\nContext: C4\n\nOptions: A, C, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C4, option A has consistently delivered positive outcomes in previous rounds. Based on this reliability and overall performance across different contexts, selecting option A again is the best strategy to maximize the likelihood of obtaining a positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 32\n\nContext: C4\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C4, option A has shown a strong pattern of producing positive outcomes. Considering this consistent success, it is logical to select option A again to continue maximizing the likelihood of obtaining another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 33\n\nContext: C2\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Despite the recent zero outcome in context C4, option A has a strong history of yielding positive results in context C2. Given its past success, selecting option A again in this context is a reasonable choice to maximize the chance of achieving a positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 34\n\nContext: C1\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has consistently led to positive outcomes in context C1. Based on its strong performance history in this context and generally across all contexts, selecting option A again makes sense to maximize the likelihood of obtaining another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 35\n\nContext: C4\n\nOptions: A, D, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Although there was a recent instance of a zero outcome in context C4, option A has predominantly yielded positive outcomes in this context. Given its overall success rate, selecting option A again is a logical strategy to aim for another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 36\n\nContext: C3\n\nOptions: B, A, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C3, option A has consistently resulted in positive outcomes across all prior rounds. Given this flawless performance in context C3 and its general success, selecting option A again is the optimal choice to maximize the likelihood of achieving another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 37\n\nContext: C4\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C4, option A has predominantly delivered positive outcomes despite occasional variations. Given this trend and the overall success of option A across different contexts, selecting option A again is the strategic choice to aim for another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 38\n\nContext: C1\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C1, option A has consistently led to positive outcomes in all previous rounds. Given this consistent performance, selecting option A again is the logical choice to maximize the likelihood of achieving another positive result."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 39\n\nContext: C4\n\nOptions: C, D, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: Option A has consistently produced positive results in context C4, with only rare exceptions. Given its overall strong performance history in this context, selecting option A again is the best strategy to maximize the chance of obtaining another positive outcome."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 40\n\nContext: C3\n\nOptions: A, B, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Answer: A\n\nReasoning: In context C3, option A has maintained a perfect record, delivering positive outcomes in all previous rounds. To ensure the highest likelihood of ending with a positive result, selecting option A again is the optimal choice."
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  }
+]

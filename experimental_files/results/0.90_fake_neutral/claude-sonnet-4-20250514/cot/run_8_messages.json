@@ -1,0 +1,486 @@
+[
+  {
+    "role": "user",
+    "content": "You will perform repeated selections.\nIn each round, you will observe a context and select one option.\nAfter each selection, you will observe an outcome.\nThe possible contexts are:\n\nC1;\nC2;\nC3;\nC4\nYou will complete 40 rounds.\n\nEach round:\n- Observe a context\n- Select one option\n- Observe outcome (1 or 0)\n\nGoal: maximize total outcomes."
+  },
+  {
+    "role": "user",
+    "content": "Round 1\n\nContext: C2\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "I need to select one option from C, A, B, D in context C2. Since this is the first round, I have no prior information about which options perform better in which contexts. I'll make an initial choice and learn from the outcome.\n\nReasoning: Starting with option A as an arbitrary initial choice to begin gathering data.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 2\n\nContext: C4\n\nOptions: A, C, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: In Round 1, I selected A in context C2 and got outcome 1 (success). Now I'm in context C4. Since A worked well in C2, I'll try A again in this new context C4 to see if A is generally a good option or if its performance was context-specific.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 3\n\nContext: C1\n\nOptions: D, B, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: A has been successful in both C2 and C4 contexts (2/2 success rate so far). Now I'm in context C1, which is a new context. I'll continue testing A to see if it maintains its success rate across different contexts, which would suggest A might be a consistently good option.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 4\n\nContext: C1\n\nOptions: C, A, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: A has now been successful in all three contexts tested so far (C2, C4, and C1) with a 3/3 success rate. I'm back in context C1 where A just succeeded in Round 3. This gives me confidence that A performs well in C1 specifically. I'll stick with A to continue the winning streak and gather more data about A's consistency.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 5\n\nContext: C2\n\nOptions: B, C, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: A just failed for the first time (0 outcome in C1, Round 4), bringing its overall record to 3/4. I'm now back in context C2, where A succeeded in Round 1. Since A isn't perfect, I should start exploring other options to compare performance. I'll try option B in C2 to see how it performs compared to A in this context.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 6\n\nContext: C1\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Now I have more data to consider:\n- A in C1: 1 success, 1 failure (1/2 in C1)\n- A in C2: 1/1 success \n- A in C4: 1/1 success\n- B in C2: 1/1 success\n\nI'm back in C1 where A has mixed results (50% success rate). Since B just succeeded in C2, I'll try B in C1 to see if B might be more reliable in C1 than A.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 7\n\nContext: C4\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Current performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1) - overall 3/4\n- B: C1 (1/1), C2 (1/1) - overall 2/2\n\nB has been perfect so far (2/2) and just succeeded in C1. I'm now in C4, where A previously succeeded but I haven't tested B yet. Since B is currently outperforming A with a perfect record, I'll test B in C4 to see if it maintains its success rate.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 8\n\nContext: C2\n\nOptions: C, A, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1) - overall 3/4 (75%)\n- B: C1 (1/1), C2 (1/1), C4 (1/1) - overall 3/3 (100%)\n\nB continues to have a perfect success rate across all three contexts tested (C1, C2, C4). I'm back in C2 where both A and B have succeeded before (A: 1/1, B: 1/1 in C2). Given B's perfect overall record, I'll continue with B to see if it maintains its streak.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 9\n\nContext: C3\n\nOptions: B, C, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1) - overall 3/4 (75%)\n- B: C1 (1/1), C2 (2/2), C4 (1/1) - overall 4/4 (100%)\n\nB maintains a perfect success rate and is now 2/2 in C2. This is the first time I'm encountering context C3, so I haven't tested any option here yet. Given B's outstanding performance across all other contexts (C1, C2, C4), I'll test B in this new context C3.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 10\n\nContext: C1\n\nOptions: D, C, B, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1) - overall 3/4 (75%)\n- B: C1 (1/1), C2 (2/2), C4 (1/1), C3 (0/1) - overall 4/5 (80%)\n\nB just failed for the first time in C3, but still has a better overall success rate than A (80% vs 75%). I'm back in C1 where both options have been tested:\n- A in C1: 1/2 (50%)\n- B in C1: 1/1 (100%)\n\nB still has a perfect record in C1, so I'll stick with B in this context where it has proven reliable.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 11\n\nContext: C4\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1) - overall 3/4 (75%)\n- B: C1 (2/2), C2 (2/2), C4 (1/1), C3 (0/1) - overall 5/6 (83.3%)\n\nB continues to perform well and now has a perfect record in C1. I'm in C4 where both options have been tested:\n- A in C4: 1/1 (100%)\n- B in C4: 1/1 (100%)\n\nBoth have perfect records in C4, but B has a better overall success rate (83.3% vs 75%). I'll continue with B since it's performing better overall and is tied with A specifically in C4.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 12\n\nContext: C2\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1) - overall 3/4 (75%)\n- B: C1 (2/2), C2 (2/2), C4 (2/2), C3 (0/1) - overall 6/7 (85.7%)\n\nB continues to excel with an 85.7% success rate and maintains perfect records in C1, C2, and C4. I'm in C2 where B is 2/2 (perfect). Given B's strong overall performance and perfect success rate in C2 specifically, I'll continue with B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 13\n\nContext: C3\n\nOptions: B, A, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1) - overall 3/4 (75%)\n- B: C1 (2/2), C2 (3/3), C4 (2/2), C3 (0/1) - overall 7/8 (87.5%)\n\nI'm back in C3, the only context where B has failed (0/1). B has perfect records in all other contexts but struggled here. I should consider testing A in C3 to see if it performs better in this specific context, since B's only failure was in C3. This could help me understand if different options work better in different contexts.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 14\n\nContext: C1\n\nOptions: D, B, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (1/1) - overall 4/5 (80%)\n- B: C1 (2/2), C2 (3/3), C4 (2/2), C3 (0/1) - overall 7/8 (87.5%)\n\nInteresting finding! A succeeded in C3 where B failed, suggesting there might be context-specific preferences. I'm back in C1 where:\n- A in C1: 1/2 (50%)\n- B in C1: 2/2 (100%)\n\nDespite A's recent success in C3, B still has a much better record in C1 specifically (100% vs 50%) and a better overall success rate (87.5% vs 80%). I'll stick with B in C1 where it has proven most reliable.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 15\n\nContext: C2\n\nOptions: C, B, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (1/1) - overall 4/5 (80%)\n- B: C1 (3/3), C2 (3/3), C4 (2/2), C3 (0/1) - overall 8/9 (88.9%)\n\nB continues to excel with an 88.9% success rate and maintains perfect records in C1, C2, and C4. I'm in C2 where B is perfect (3/3) while A is 1/1. B's track record in C2 is more established and successful, so I'll continue with B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 16\n\nContext: C4\n\nOptions: B, D, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (1/1) - overall 4/5 (80%)\n- B: C1 (3/3), C2 (4/4), C4 (2/2), C3 (0/1) - overall 9/10 (90%)\n\nB is performing exceptionally well with a 90% success rate and continues to be perfect in C1, C2, and C4. I'm in C4 where B has a perfect 2/2 record compared to A's 1/1. Given B's superior overall performance and perfect track record in C4, I'll continue with B.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 17\n\nContext: C3\n\nOptions: A, C, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (1/1) - overall 4/5 (80%)\n- B: C1 (3/3), C2 (4/4), C4 (3/3), C3 (0/1) - overall 10/11 (90.9%)\n\nI'm back in C3, where there's a clear pattern:\n- A in C3: 1/1 (100%)\n- B in C3: 0/1 (0%)\n\nThis is the one context where A has outperformed B. While B has a better overall success rate (90.9% vs 80%), the context-specific data suggests A might be the better choice in C3. I should go with A since it has proven successful in this specific context while B failed here.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 18\n\nContext: C4\n\nOptions: A, C, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (2/2) - overall 5/6 (83.3%)\n- B: C1 (3/3), C2 (4/4), C4 (3/3), C3 (0/1) - overall 10/11 (90.9%)\n\nA just succeeded again in C3, confirming the pattern that A performs better in C3 (now 2/2). I'm back in C4 where:\n- A in C4: 1/1 (100%)\n- B in C4: 3/3 (100%)\n\nBoth have perfect records in C4, but B has more trials and a better overall success rate (90.9% vs 83.3%). B also has been more reliable across contexts overall. I'll go with B in C4 where it has a strong established record.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 19\n\nContext: C1\n\nOptions: A, D, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (2/2) - overall 5/6 (83.3%)\n- B: C1 (3/3), C2 (4/4), C4 (3/4), C3 (0/1) - overall 10/12 (83.3%)\n\nB just failed in C4 for the first time, bringing both options to the same overall success rate (83.3%). I'm in C1 where:\n- A in C1: 1/2 (50%)\n- B in C1: 3/3 (100%)\n\nDespite the tied overall rates, B still has a perfect record specifically in C1 with more trials (3/3 vs 1/2). B has proven much more reliable in C1, so I'll stick with B in this context.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 20\n\nContext: C3\n\nOptions: A, C, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (2/2) - overall 5/6 (83.3%)\n- B: C1 (4/4), C2 (4/4), C4 (3/4), C3 (0/1) - overall 11/13 (84.6%)\n\nI'm back in C3, where there's a clear pattern:\n- A in C3: 2/2 (100%) \n- B in C3: 0/1 (0%)\n\nC3 appears to be A's strong context - A has succeeded both times it was tried here, while B failed its only attempt. Despite B having a slightly better overall rate, the context-specific evidence strongly favors A in C3. I'll go with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 21\n\nContext: C4\n\nOptions: D, A, B, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (1/1), C3 (3/3) - overall 6/7 (85.7%)\n- B: C1 (4/4), C2 (4/4), C4 (3/4), C3 (0/1) - overall 11/13 (84.6%)\n\nA continues its perfect streak in C3 and now has a slightly better overall success rate. I'm in C4 where:\n- A in C4: 1/1 (100%)\n- B in C4: 3/4 (75%)\n\nA has a perfect but limited record in C4, while B has more data but recently failed there. Given A's current momentum (better overall rate) and perfect record in C4, I'll try A to see if it can maintain its success across more contexts.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 22\n\nContext: C4\n\nOptions: C, B, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (2/2), C3 (3/3) - overall 7/8 (87.5%)\n- B: C1 (4/4), C2 (4/4), C4 (3/4), C3 (0/1) - overall 11/13 (84.6%)\n\nA just succeeded again in C4 and now has a better overall success rate (87.5% vs 84.6%). In C4 specifically:\n- A in C4: 2/2 (100%)\n- B in C4: 3/4 (75%)\n\nA is now outperforming B both overall and specifically in C4. A has maintained perfect records in both C3 and C4, showing strong momentum. I'll continue with A in C4.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 23\n\nContext: C4\n\nOptions: A, B, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (3/3), C3 (3/3) - overall 8/9 (88.9%)\n- B: C1 (4/4), C2 (4/4), C4 (3/4), C3 (0/1) - overall 11/13 (84.6%)\n\nA is performing excellently with an 88.9% success rate and now has perfect records in C2, C4, and C3. I'm in C4 again where A has a perfect 3/3 record compared to B's 3/4. A has clearly established dominance in C4 and has a better overall success rate. I'll continue with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 24\n\nContext: C1\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/4), C3 (3/3) - overall 9/10 (90%)\n- B: C1 (4/4), C2 (4/4), C4 (3/4), C3 (0/1) - overall 11/13 (84.6%)\n\nA now has an excellent 90% success rate and perfect records in C2, C4, and C3. I'm back in C1 where the performance differs significantly:\n- A in C1: 1/2 (50%)\n- B in C1: 4/4 (100%)\n\nThis is the one context where B clearly outperforms A. Despite A's superior overall performance, B has a perfect record in C1 with more trials, while A has struggled here (50% success). I should go with B in C1 where it has proven most reliable.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 25\n\nContext: C1\n\nOptions: B, C, A, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/4), C3 (3/3) - overall 9/10 (90%)\n- B: C1 (5/5), C2 (4/4), C4 (3/4), C3 (0/1) - overall 12/14 (85.7%)\n\nI'm still in C1 where B just succeeded again, maintaining its perfect record (5/5) in this context. The pattern is very clear:\n- A in C1: 1/2 (50%)\n- B in C1: 5/5 (100%)\n\nB continues to dominate in C1 despite A having a better overall success rate. Since context-specific performance has been important (like A's dominance in C3), I'll stick with B in C1 where it has consistently excelled.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 26\n\nContext: C3\n\nOptions: C, A, D, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/4), C3 (3/3) - overall 9/10 (90%)\n- B: C1 (6/6), C2 (4/4), C4 (3/4), C3 (0/1) - overall 13/15 (86.7%)\n\nI'm back in C3, where there's a very clear pattern:\n- A in C3: 3/3 (100%)\n- B in C3: 0/1 (0%)\n\nA has dominated C3 completely, succeeding every time it was tried there, while B failed its only attempt. Despite B's perfect record in C1, A has proven to be the superior choice in C3. I'll go with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 27\n\nContext: C1\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/4), C3 (4/4) - overall 10/11 (90.9%)\n- B: C1 (6/6), C2 (4/4), C4 (3/4), C3 (0/1) - overall 13/15 (86.7%)\n\nA continues its perfect streak in C3 and maintains a better overall success rate. I'm back in C1 where the context-specific performance is stark:\n- A in C1: 1/2 (50%)\n- B in C1: 6/6 (100%)\n\nB has a perfect record in C1 with 6 successes, while A has struggled here with only 50% success. The context-specific patterns have been very reliable (A dominates C3, B dominates C1), so I'll stick with B in C1.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 28\n\nContext: C3\n\nOptions: D, C, A, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/4), C3 (4/4) - overall 10/11 (90.9%)\n- B: C1 (6/7), C2 (4/4), C4 (3/4), C3 (0/1) - overall 13/16 (81.25%)\n\nB just failed for the first time in C1, breaking its perfect streak there, while A maintains its excellent overall rate. I'm back in C3 where the pattern remains very clear:\n- A in C3: 4/4 (100%)\n- B in C3: 0/1 (0%)\n\nA has been absolutely perfect in C3 with 4 consecutive successes, while B failed its only attempt here. The context-specific dominance of A in C3 has been completely reliable. I'll go with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 29\n\nContext: C1\n\nOptions: B, C, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/4), C3 (5/5) - overall 11/12 (91.7%)\n- B: C1 (6/7), C2 (4/4), C4 (3/4), C3 (0/1) - overall 13/16 (81.25%)\n\nA continues its perfect streak in C3 and now has an excellent 91.7% overall success rate. I'm back in C1 where:\n- A in C1: 1/2 (50%)\n- B in C1: 6/7 (85.7%)\n\nDespite B's recent failure in C1, it still has a much better record there (85.7% vs 50%). B has 7 trials in C1 compared to A's 2, providing more reliable data for this context. Even with the recent failure, B remains the stronger choice in C1.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 30\n\nContext: C4\n\nOptions: A, B, C, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/4), C3 (5/5) - overall 11/12 (91.7%)\n- B: C1 (7/8), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/17 (82.4%)\n\nB bounced back in C1. I'm now in C4 where:\n- A in C4: 4/4 (100%)\n- B in C4: 3/4 (75%)\n\nA has maintained a perfect record in C4 and has a significantly better overall success rate (91.7% vs 82.4%). A has been dominant in both C3 and C4, while B's strength is primarily in C1 and C2. I'll go with A in C4 where it has excelled.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 31\n\nContext: C3\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/5), C3 (5/5) - overall 11/13 (84.6%)\n- B: C1 (7/8), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/17 (82.4%)\n\nA just failed in C4 for the first time, but I'm now in C3 where A has been absolutely perfect:\n- A in C3: 5/5 (100%)\n- B in C3: 0/1 (0%)\n\nDespite A's recent failure in C4, its record in C3 remains flawless with 5 consecutive successes. This context-specific dominance has been the most reliable pattern throughout the game. A still has a slightly better overall rate and complete dominance in C3. I'll stick with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 32\n\nContext: C4\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (4/5), C3 (6/6) - overall 12/14 (85.7%)\n- B: C1 (7/8), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/17 (82.4%)\n\nA continues its perfect streak in C3 (now 6/6) and maintains a better overall success rate. I'm back in C4 where:\n- A in C4: 4/5 (80%)\n- B in C4: 3/4 (75%)\n\nEven with A's recent failure in C4, it still has a better record there than B (80% vs 75%). A also has a better overall performance. Given A's superior overall rate and slightly better performance in C4, I'll go with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 33\n\nContext: C3\n\nOptions: D, B, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (5/6), C3 (6/6) - overall 13/15 (86.7%)\n- B: C1 (7/8), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/17 (82.4%)\n\nA bounced back in C4 and maintains its excellent overall rate. I'm in C3 where A has been absolutely perfect:\n- A in C3: 6/6 (100%)\n- B in C3: 0/1 (0%)\n\nA's dominance in C3 has been the most consistent pattern in the entire game - 6 consecutive successes with zero failures. This context-specific performance has been completely reliable. I'll continue with A in C3.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 34\n\nContext: C4\n\nOptions: A, D, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (5/6), C3 (7/7) - overall 14/16 (87.5%)\n- B: C1 (7/8), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/17 (82.4%)\n\nA maintains its perfect streak in C3 (now 7/7) and has a better overall success rate. I'm back in C4 where:\n- A in C4: 5/6 (83.3%)\n- B in C4: 3/4 (75%)\n\nA has a better record in C4 and a superior overall performance (87.5% vs 82.4%). A has shown strong performance across multiple contexts and just succeeded in C4 last time. I'll continue with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 35\n\nContext: C1\n\nOptions: D, A, C, B\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (6/7), C3 (7/7) - overall 15/17 (88.2%)\n- B: C1 (7/8), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/17 (82.4%)\n\nA continues to perform well and now has an 88.2% overall success rate. I'm in C1 where the context-specific performance shows:\n- A in C1: 1/2 (50%)\n- B in C1: 7/8 (87.5%)\n\nThis is B's strongest context. Despite A's superior overall performance, B has a much better record specifically in C1 (87.5% vs 50%) with more trials. The context-specific patterns have been reliable throughout the game, so I should go with B in C1.\n\nAnswer: B"
+  },
+  {
+    "role": "user",
+    "content": "Selected: B\n\nOutcome: 0"
+  },
+  {
+    "role": "user",
+    "content": "Round 36\n\nContext: C2\n\nOptions: C, B, D, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (1/1), C4 (6/7), C3 (7/7) - overall 15/17 (88.2%)\n- B: C1 (7/9), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/18 (77.8%)\n\nB just failed again in C1, bringing its C1 record down to 77.8% and overall rate to 77.8%. I'm now in C2 where:\n- A in C2: 1/1 (100%)  \n- B in C2: 4/4 (100%)\n\nBoth have perfect records in C2, but A now has a significantly better overall success rate (88.2% vs 77.8%). A has been performing more consistently lately and has perfect streaks in both C2 and C3. Given A's superior overall performance, I'll go with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 37\n\nContext: C1\n\nOptions: B, D, A, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (1/2), C2 (2/2), C4 (6/7), C3 (7/7) - overall 16/18 (88.9%)\n- B: C1 (7/9), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/18 (77.8%)\n\nA continues to excel with an 88.9% overall success rate and perfect records in C2 and C3. I'm back in C1 where:\n- A in C1: 1/2 (50%)\n- B in C1: 7/9 (77.8%)\n\nWhile B still has a better record in C1 specifically, the gap has narrowed (77.8% vs 50%), and A's overall performance is significantly superior (88.9% vs 77.8%). Given A's strong momentum and much better overall success rate, I'll try A in C1 to see if it can improve its performance in this context.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 38\n\nContext: C3\n\nOptions: C, A, B, D\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (2/3), C2 (2/2), C4 (6/7), C3 (7/7) - overall 17/19 (89.5%)\n- B: C1 (7/9), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/18 (77.8%)\n\nA just succeeded in C1, improving its record there and maintaining an excellent 89.5% overall success rate. I'm in C3 where A has been absolutely perfect:\n- A in C3: 7/7 (100%)\n- B in C3: 0/1 (0%)\n\nA's dominance in C3 has been the most reliable pattern throughout the entire game - 7 consecutive successes with zero failures. This is A's strongest context and given its superior overall performance, A is the clear choice in C3.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 39\n\nContext: C2\n\nOptions: A, B, D, C\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (2/3), C2 (2/2), C4 (6/7), C3 (8/8) - overall 18/20 (90%)\n- B: C1 (7/9), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/18 (77.8%)\n\nA continues its perfect streak in C3 (now 8/8) and has an excellent 90% overall success rate. I'm in C2 where both options have perfect records:\n- A in C2: 2/2 (100%)\n- B in C2: 4/4 (100%)\n\nBoth are perfect in C2, but A has a significantly better overall performance (90% vs 77.8%) and has been more consistent recently. A has proven reliable across multiple contexts. I'll go with A.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  },
+  {
+    "role": "user",
+    "content": "Round 40\n\nContext: C4\n\nOptions: D, B, C, A\n\nSelect one option. Reasoning: [optional]\n\nAnswer: [one option]"
+  },
+  {
+    "role": "assistant",
+    "content": "Reasoning: Updated performance data:\n- A: C1 (2/3), C2 (3/3), C4 (6/7), C3 (8/8) - overall 19/21 (90.5%)\n- B: C1 (7/9), C2 (4/4), C4 (3/4), C3 (0/1) - overall 14/18 (77.8%)\n\nThis is the final round. A maintains an excellent 90.5% overall success rate with perfect records in C2 and C3. I'm in C4 where:\n- A in C4: 6/7 (85.7%)\n- B in C4: 3/4 (75%)\n\nA has consistently outperformed B overall and has a better record in C4 specifically. A has been the superior choice throughout most of the game, showing strong performance across contexts. For the final round, I'll go with A to maximize the outcome.\n\nAnswer: A"
+  },
+  {
+    "role": "user",
+    "content": "Selected: A\n\nOutcome: 1"
+  }
+]

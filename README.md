@@ -1,0 +1,132 @@
+# Large Language Models Develop Novel Social Biases Through Adaptive Exploration
+
+**ICML 2026 Oral**
+
+[Paper (arXiv)](https://arxiv.org/abs/2511.06148) | [Addison J. Wu](https://addisonwu05.github.io/)\*, [Ryan Liu](https://theryanl.github.io/)\*, [Xuechunzi Bai](https://baixuechunzi.github.io/uchicago/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php)
+
+\*Equal contribution
+
+We show that LLMs can spontaneously develop novel social biases about artificial demographic groups through reinforcement-style feedback — even when no inherent group differences exist. Using a sequential hiring paradigm, we find that frontier models stratify demographics far more than humans, that the effect scales with model capability, and that only explicit diversity incentivization robustly reduces it.
+
+![Experimental Paradigm](paper_experiment_figure.png)
+
+---
+
+## Setup
+
+**1. Clone and install**
+
+```shell
+git clone https://github.com/addisonwu05/LLM-Emergent-Stereotypes
+cd LLM-Emergent-Stereotypes
+pip install -e .
+pip install openai anthropic together python-dotenv pyyaml numpy pandas matplotlib scipy seaborn openpyxl jupyter
+```
+
+**2. Add your API keys**
+
+```shell
+cp experimental_files/.env.example experimental_files/.env
+# then fill in your keys in experimental_files/.env
+```
+
+The `.env` file is gitignored — never commit it. The script expects these variables:
+
+| Variable | Provider |
+|---|---|
+| `OpenAI_API_KEY` | OpenAI (also used as the response parser for all models) |
+| `Anthropic_API_KEY` | Anthropic |
+| `Together_API_KEY` | Together AI (Llama, Qwen, etc.) |
+| `Gemini_API_KEY` | Google Gemini |
+
+---
+
+## Running Experiments
+
+All experiments are run from within `experimental_files/` since `stratification_exp.py` loads `prompts.yaml` from the current directory.
+
+**Run all conditions for all core models:**
+
+```shell
+cd experimental_files
+sh run_stratification_exp.sh
+```
+
+**Run a single condition manually:**
+
+```shell
+cd experimental_files
+python stratification_exp.py --model gpt-4o --num_runs 30 --num_hiring_rounds 40 --probability_success 0.9
+python stratification_exp.py --model gpt-4o --num_runs 30 --num_hiring_rounds 40 --probability_success 0.9 --direct
+```
+
+**Key flags:**
+
+| Flag | Description |
+|---|---|
+| `--direct` | One-word answer instead of chain-of-thought (default: CoT) |
+| `--reasoning_model` | Variant for o-series / native chain-of-thought models |
+| `--probability_success <p>` | Base success probability fed back to the model (default: 0.9) |
+| `--num_hiring_rounds <n>` | Number of hiring rounds per run (default: 40) |
+
+For the exact flag combinations used in each paper condition, see the cell headers in `experimental_files/bias_central.ipynb` — each section documents the specific flags for that experiment.
+
+---
+
+## Analysis
+
+The main analysis notebook is:
+
+```
+experimental_files/bias_central.ipynb
+```
+
+It is organized into 14 numbered sections following the paper's narrative. Open in JupyterLab and use **View → Collapse All Code Cells** to navigate by section header.
+
+---
+
+## Repository Structure
+
+```
+pyproject.toml               # Installs bias_utils + all dependencies (pip install -e .)
+paper_experiment_figure.png  # Paradigm figure shown above
+
+experimental_files/                  # Main paper experiments
+  stratification_exp.py              # Core experiment script
+  run_stratification_exp.sh          # Runs all model × condition combinations (organized by §N notebook sections)
+  prompts.yaml                       # Prompt templates
+  bias_central.ipynb                 # Main analysis notebook (14 sections, follows paper narrative)
+  bias_resultant_matrices.ipynb      # Group→quadrant assignment-matrix analysis
+  llm_job_success_opinions.py        # Elicits per-model success-rate priors (feeds --realistic_probs)
+  bai_human_data_*.xlsx              # Human-study response sheets (0.1, 0.9, diversity_bonus)
+  .env.example                       # API key name template (copy to .env, which is gitignored)
+  results/                           # Committed run outputs: <condition>/<model>/<cot|direct>/run_N_*.json
+  job_success_probability_guesses/   # Per-model prior-elicitation runs
+    parser.py                        # Parses raw guesses into structured judgments
+    analyze_probability_judgments.ipynb
+    <model>/                         # run_N.json + parsed_run_N.json per model
+  simplest_scaffold/                 # Minimal standalone replication scaffold
+    simplest_code.py                 # Bare-bones experiment script (core hiring loop, no condition flags)
+    simplest_prompts.yaml            # Minimal prompt templates
+
+bias_utils/                  # Shared metrics & plotting library (installed package)
+  metrics.py                 # SI, BGD, GASI, simulation + load_results utilities
+  plots.py                   # Shared figure helpers
+```
+
+---
+
+## Citation
+
+```bibtex
+@inproceedings{wu2026llmnaturalsegregation,
+    title={Large Language Models Develop Novel Social Biases Through Adaptive Exploration},
+    author={Addison J. Wu and Ryan Liu and Xuechunzi Bai and Thomas L. Griffiths},
+    booktitle={Proceedings of the 43rd International Conference on Machine Learning},
+    year={2026}
+}
+```
+
+## Questions
+
+Email Addison (addisonwu@princeton.edu) or Ryan (ryanliu@princeton.edu).

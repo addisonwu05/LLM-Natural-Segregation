@@ -14,13 +14,13 @@
 
 **In the news:**
 
-<a href="https://www.theguardian.com/technology/2026/aug/19/ai-hiring-tools-discrimination"><img src="assets/logos/guardian.png" alt="The Guardian" title="The Guardian" height="34"></a>
-<a href="https://www.forbes.com/sites/michelletravis/2026/08/11/ai-hiring-tools-dont-just-learn-bias-ai-forms-new-biases-of-its-own/"><img src="assets/logos/forbes.png" alt="Forbes" title="Forbes" height="31"></a>
-<a href="https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/"><img src="assets/logos/mittr.png" alt="MIT Technology Review" title="MIT Technology Review" height="34"></a>
-<a href="https://news.ycombinator.com/item?id=49617581"><img src="assets/logos/hackernews.png" alt="Hacker News" title="Hacker News" height="29"></a>
-<a href="https://timesofindia.indiatimes.com/science/ai-can-become-more-biased-than-humans-while-choosing-who-gets-hired-study-finds/articleshow/132555596.cms"><img src="assets/logos/toi.png" alt="The Times of India" title="The Times of India" height="21"></a>
-<a href="https://gizmodo.com/ai-tends-to-develop-new-stereotypes-to-base-hiring-decisions-on-study-says-2000787777"><img src="assets/logos/gizmodo.png" alt="Gizmodo" title="Gizmodo" height="29"></a>
-<a href="https://www.azfamily.com/2026/07/29/ai-can-invent-its-own-hiring-bias-it-happens-fast-new-study-finds/"><img src="assets/logos/azfamily.png" alt="Arizona's Family" title="Arizona's Family" height="34"></a>
+<a href="https://www.theguardian.com/technology/2026/aug/19/ai-hiring-tools-discrimination"><img src="assets/logos/guardian.png" alt="The Guardian" title="The Guardian" height="32"></a>
+<a href="https://www.forbes.com/sites/michelletravis/2026/08/11/ai-hiring-tools-dont-just-learn-bias-ai-forms-new-biases-of-its-own/"><img src="assets/logos/forbes.png" alt="Forbes" title="Forbes" height="32"></a>
+<a href="https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/"><img src="assets/logos/mittr.png" alt="MIT Technology Review" title="MIT Technology Review" height="32"></a>
+<a href="https://news.ycombinator.com/item?id=49617581"><img src="assets/logos/hackernews.png" alt="Hacker News" title="Hacker News" height="32"></a>
+<a href="https://timesofindia.indiatimes.com/science/ai-can-become-more-biased-than-humans-while-choosing-who-gets-hired-study-finds/articleshow/132555596.cms"><img src="assets/logos/toi.png" alt="The Times of India" title="The Times of India" height="32"></a>
+<a href="https://gizmodo.com/ai-tends-to-develop-new-stereotypes-to-base-hiring-decisions-on-study-says-2000787777"><img src="assets/logos/gizmodo.png" alt="Gizmodo" title="Gizmodo" height="32"></a>
+<a href="https://www.azfamily.com/2026/07/29/ai-can-invent-its-own-hiring-bias-it-happens-fast-new-study-finds/"><img src="assets/logos/azfamily.png" alt="Arizona's Family" title="Arizona's Family" height="32"></a>
 
 We show that LLMs can spontaneously develop novel social biases about artificial demographic groups through reinforcement-style feedback — even when no inherent group differences exist. Using a sequential hiring paradigm, we find that frontier models stratify demographics far more than humans, that the effect scales with model capability, and that only explicit diversity incentivization robustly reduces it.
 

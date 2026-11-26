@@ -2,8 +2,8 @@
 
 **ICML 2026 Oral**
 
-[![ICML 2026 Oral](https://img.shields.io/badge/ICML%202026-Oral-1f4e99)](https://icml.cc/virtual/2026/oral/71093)
-[![arXiv](https://img.shields.io/badge/arXiv-2511.06148-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.06148)
+[![ICML 2026 Oral](https://img.shields.io/badge/ICML%202026-Oral-1f4e99?style=for-the-badge)](https://icml.cc/virtual/2026/oral/71093)
+[![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.06148)
 
 [Addison J. Wu](https://addisonwu05.github.io/)\*, [Ryan Liu](https://theryanl.github.io/)\*, [Xuechunzi Bai](https://baixuechunzi.github.io/uchicago/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php)
 

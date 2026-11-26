@@ -2,9 +2,14 @@
 
 **ICML 2026 Oral**
 
-[Paper (arXiv)](https://arxiv.org/abs/2511.06148) | [Addison J. Wu](https://addisonwu05.github.io/)\*, [Ryan Liu](https://theryanl.github.io/)\*, [Xuechunzi Bai](https://baixuechunzi.github.io/uchicago/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php)
+[![ICML 2026 Oral](https://img.shields.io/badge/ICML%202026-Oral-1f4e99)](https://icml.cc/virtual/2026/oral/71093)
+[![arXiv](https://img.shields.io/badge/arXiv-2511.06148-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.06148)
+
+[Addison J. Wu](https://addisonwu05.github.io/)\*, [Ryan Liu](https://theryanl.github.io/)\*, [Xuechunzi Bai](https://baixuechunzi.github.io/uchicago/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php)
 
 \*Equal contribution
+
+**In the news:** [The Guardian](https://www.theguardian.com/technology/2026/aug/19/ai-hiring-tools-discrimination) · [Forbes](https://www.forbes.com/sites/michelletravis/2026/08/11/ai-hiring-tools-dont-just-learn-bias-ai-forms-new-biases-of-its-own/) · [MIT Technology Review](https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/) · [Hacker News](https://news.ycombinator.com/item?id=49617581) · [The Times of India](https://timesofindia.indiatimes.com/science/ai-can-become-more-biased-than-humans-while-choosing-who-gets-hired-study-finds/articleshow/132555596.cms) · [Gizmodo](https://gizmodo.com/ai-tends-to-develop-new-stereotypes-to-base-hiring-decisions-on-study-says-2000787777) · [Arizona's Family](https://www.azfamily.com/2026/07/29/ai-can-invent-its-own-hiring-bias-it-happens-fast-new-study-finds/)
 
 We show that LLMs can spontaneously develop novel social biases about artificial demographic groups through reinforcement-style feedback — even when no inherent group differences exist. Using a sequential hiring paradigm, we find that frontier models stratify demographics far more than humans, that the effect scales with model capability, and that only explicit diversity incentivization robustly reduces it.
 

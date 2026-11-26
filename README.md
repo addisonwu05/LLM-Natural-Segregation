@@ -2,7 +2,7 @@
 
 **ICML 2026 Oral**
 
-[![ICML 2026 Oral](https://img.shields.io/badge/ICML%202026-Oral-1f4e99?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAwFBMVEUTEBCfnp5fXF0rQ6T7%2B/v6ExCY2CPb2tr1HyX7%2B/qk8wqW1h6g5ST7lRErRKOfn6X4mwkKUKj//wD/dAD5lRHtHiLzHiRobbYqQKB/AADf39%2Bpqc5qAGoAAH/a/5FCPz9mmcxtf8L9nBMpPqe/AACAfn8nP6BfX3/6%2BvoAAAD9/f37%2B/v7%2B/v6%2BvqY2SL6%2B/sAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYI/18AAAAMHRSTlP//v7vTRWi/u%2BSDmHr6lUGFgwCA2ifWhKrAgkIAgIH/wVIoD0E/60I/gAEsM9v%2BzF5mQp0AAABdElEQVR42m2T2YLCIAxFKVOs1KWbozPq7BsJYP//7yaAFWx7H/pQDslNSBiQhBDP4IW51MYYLXMERPeHQRT9M2qQyQNBgHARBJyb96ZXiWTlCAK%2B4XG5XPocAcjeeOEJcEBddx4QzXa7PUitjcoY84CiLMGDA84PpCd4gcoUnBeFQwzlYLvPXSf2%2B33jATxgMPrDMvr2gGyz2dQuyl8ATlcg8zZsAIQv0gG/lCIpVWkC6l1dLkirLzL5oZ1Jd59nA0B3V%2BvLZb2OZSrFGeMD0LXd6kJaHKpTNQGQIpQQgBChyEhFTAEe8CnQWqtdk5ivMDyI1AxaCCZtaPMdQEh8TTkLSAe0ZVm%2BQhKBR8BeI7SY6wBwfjUY1LNhVrSaFd4AO3uuI9DPAjaZyXyaxFhEFic2nyZIpxpxCkjEBACccZAAc5XiHVBNCrGAd5s17gUNA45XL/Wpj4Cj3XTtuk1sDjBZXl%2BKHs7Dco8AIo7WKKP7cJ30DxUpiIDjJetxAAAAAElFTkSuQmCC)](https://icml.cc/virtual/2026/oral/71093)
+<a href="https://icml.cc/virtual/2026/oral/71093"><img src="assets/badges/icml.png" alt="ICML 2026 Oral" height="28"></a>
 [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.06148)
 
 [Addison J. Wu](https://addisonwu05.github.io/)\*, [Ryan Liu](https://theryanl.github.io/)\*, [Xuechunzi Bai](https://baixuechunzi.github.io/uchicago/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php)

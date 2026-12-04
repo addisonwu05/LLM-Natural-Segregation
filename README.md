@@ -31,8 +31,8 @@
 
 **Cited in:**
 
+<a href="https://oecd.ai/en/incidents/2026-07-20-2585"><img src="assets/logos/oecd.png" alt="OECD AI Incidents Monitor" title="OECD AI Incidents Monitor: AI Hiring Systems Found to Exhibit Greater Bias Than Humans" height="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.stanfordlawreview.org/online/unpacking-ai-bias-and-the-antidiscrimination-law-dilemma/"><img src="assets/logos/stanfordlawreview.png" alt="Stanford Law Review Online" title="Stanford Law Review Online: Unpacking AI Bias and the Antidiscrimination Law Dilemma (cites this paper)" height="48"></a>
-<a href="https://oecd.ai/en/incidents/2026-07-20-2585"><img src="assets/logos/oecd.png" alt="OECD AI Incidents Monitor" title="OECD AI Incidents Monitor: AI Hiring Systems Found to Exhibit Greater Bias Than Humans" height="48"></a>
 
 We show that LLMs can spontaneously develop novel social biases about artificial demographic groups through reinforcement-style feedback — even when no inherent group differences exist. Using a sequential hiring paradigm, we find that frontier models stratify demographics far more than humans, that the effect scales with model capability, and that only explicit diversity incentivization robustly reduces it.
 

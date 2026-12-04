@@ -24,6 +24,7 @@
 <br>
 <a href="https://m.huxiu.com/article/4880996.html"><img src="assets/logos/huxiu.png" alt="Huxiu" title="Huxiu 虎嗅 (in Chinese)" height="32"></a>
 <a href="https://technews.tw/2026/07/22/ai-recruitment-discrimination/"><img src="assets/logos/technews.png" alt="TechNews" title="TechNews 科技新報 (in Chinese)" height="32"></a>
+<a href="https://techno.nv.ua/ukr/it-industry/shtuchniy-intelekt-u-naymi-movni-modeli-mozhut-stvoryuvati-novi-uperedzhennya-50625975.html"><img src="assets/logos/nv.png" alt="NV" title="NV (in Ukrainian)" height="32"></a>
 <a href="https://exame.com/carreira/estudo-aponta-que-a-ia-tende-a-desenvolver-novos-estereotipos-para-basear-decisoes-de-contratacao/"><img src="assets/logos/exame.png" alt="Exame" title="Exame (in Portuguese)" height="32"></a>
 <a href="https://news.ycombinator.com/item?id=49617581"><img src="assets/logos/hackernews.png" alt="Hacker News" title="Hacker News" height="32"></a>
 <a href="https://gizmodo.com/ai-tends-to-develop-new-stereotypes-to-base-hiring-decisions-on-study-says-2000787777"><img src="assets/logos/gizmodo.png" alt="Gizmodo" title="Gizmodo" height="32"></a>
@@ -31,7 +32,7 @@
 
 **Cited in:**
 
-<a href="https://oecd.ai/en/incidents/2026-07-20-2585"><img src="assets/logos/oecd.png" alt="OECD AI Incidents Monitor" title="OECD AI Incidents Monitor: AI Hiring Systems Found to Exhibit Greater Bias Than Humans" height="48"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://oecd.ai/en/incidents/2026-07-20-2585"><img src="assets/logos/oecdai.png" alt="OECD.AI Policy Observatory" title="OECD.AI Policy Observatory, AI Incidents Monitor: AI Hiring Systems Found to Exhibit Greater Bias Than Humans" height="48"></a>
 <a href="https://www.stanfordlawreview.org/online/unpacking-ai-bias-and-the-antidiscrimination-law-dilemma/"><img src="assets/logos/stanfordlawreview.png" alt="Stanford Law Review Online" title="Stanford Law Review Online: Unpacking AI Bias and the Antidiscrimination Law Dilemma (cites this paper)" height="48"></a>
 
 We show that LLMs can spontaneously develop novel social biases about artificial demographic groups through reinforcement-style feedback — even when no inherent group differences exist. Using a sequential hiring paradigm, we find that frontier models stratify demographics far more than humans, that the effect scales with model capability, and that only explicit diversity incentivization robustly reduces it.

@@ -21,6 +21,7 @@
 <a href="https://www.techbrew.com/stories/ai-hiring-bias-worse-research-princeton-uchicago"><img src="assets/logos/techbrew.png" alt="Tech Brew" title="Tech Brew" height="32"></a>
 <a href="https://timesofindia.indiatimes.com/science/ai-can-become-more-biased-than-humans-while-choosing-who-gets-hired-study-finds/articleshow/132555596.cms"><img src="assets/logos/toi.png" alt="The Times of India" title="The Times of India" height="32"></a>
 <a href="https://tg24.sky.it/tecnologia/2026/08/22/ai-colloqui-lavoro-discriminazione-studio"><img src="assets/logos/skytg24.png" alt="Sky TG24" title="Sky TG24 (in Italian)" height="32"></a>
+<br>
 <a href="https://m.huxiu.com/article/4880996.html"><img src="assets/logos/huxiu.png" alt="Huxiu" title="Huxiu 虎嗅 (in Chinese)" height="32"></a>
 <a href="https://technews.tw/2026/07/22/ai-recruitment-discrimination/"><img src="assets/logos/technews.png" alt="TechNews" title="TechNews 科技新報 (in Chinese)" height="32"></a>
 <a href="https://exame.com/carreira/estudo-aponta-que-a-ia-tende-a-desenvolver-novos-estereotipos-para-basear-decisoes-de-contratacao/"><img src="assets/logos/exame.png" alt="Exame" title="Exame (in Portuguese)" height="32"></a>

@@ -17,10 +17,21 @@
 <a href="https://www.theguardian.com/technology/2026/aug/19/ai-hiring-tools-discrimination"><img src="assets/logos/guardian.png" alt="The Guardian" title="The Guardian" height="32"></a>
 <a href="https://www.forbes.com/sites/michelletravis/2026/08/11/ai-hiring-tools-dont-just-learn-bias-ai-forms-new-biases-of-its-own/"><img src="assets/logos/forbes.png" alt="Forbes" title="Forbes" height="32"></a>
 <a href="https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/"><img src="assets/logos/mittr.png" alt="MIT Technology Review" title="MIT Technology Review" height="32"></a>
-<a href="https://news.ycombinator.com/item?id=49617581"><img src="assets/logos/hackernews.png" alt="Hacker News" title="Hacker News" height="32"></a>
+<a href="https://www.shrm.org/topics-tools/news/technology/ai-can-develop-its-own-hiring-biases"><img src="assets/logos/shrm.png" alt="SHRM" title="SHRM" height="32"></a>
+<a href="https://www.techbrew.com/stories/ai-hiring-bias-worse-research-princeton-uchicago"><img src="assets/logos/techbrew.png" alt="Tech Brew" title="Tech Brew" height="32"></a>
 <a href="https://timesofindia.indiatimes.com/science/ai-can-become-more-biased-than-humans-while-choosing-who-gets-hired-study-finds/articleshow/132555596.cms"><img src="assets/logos/toi.png" alt="The Times of India" title="The Times of India" height="32"></a>
+<a href="https://tg24.sky.it/tecnologia/2026/08/22/ai-colloqui-lavoro-discriminazione-studio"><img src="assets/logos/skytg24.png" alt="Sky TG24" title="Sky TG24 (in Italian)" height="32"></a>
+<a href="https://m.huxiu.com/article/4880996.html"><img src="assets/logos/huxiu.png" alt="Huxiu" title="Huxiu 虎嗅 (in Chinese)" height="32"></a>
+<a href="https://technews.tw/2026/07/22/ai-recruitment-discrimination/"><img src="assets/logos/technews.png" alt="TechNews" title="TechNews 科技新報 (in Chinese)" height="32"></a>
+<a href="https://exame.com/carreira/estudo-aponta-que-a-ia-tende-a-desenvolver-novos-estereotipos-para-basear-decisoes-de-contratacao/"><img src="assets/logos/exame.png" alt="Exame" title="Exame (in Portuguese)" height="32"></a>
+<a href="https://news.ycombinator.com/item?id=49617581"><img src="assets/logos/hackernews.png" alt="Hacker News" title="Hacker News" height="32"></a>
 <a href="https://gizmodo.com/ai-tends-to-develop-new-stereotypes-to-base-hiring-decisions-on-study-says-2000787777"><img src="assets/logos/gizmodo.png" alt="Gizmodo" title="Gizmodo" height="32"></a>
 <a href="https://www.azfamily.com/2026/07/29/ai-can-invent-its-own-hiring-bias-it-happens-fast-new-study-finds/"><img src="assets/logos/azfamily.png" alt="Arizona's Family" title="Arizona's Family" height="32"></a>
+
+**Cited in:**
+
+<a href="https://www.stanfordlawreview.org/online/unpacking-ai-bias-and-the-antidiscrimination-law-dilemma/"><img src="assets/logos/stanfordlawreview.png" alt="Stanford Law Review Online" title="Stanford Law Review Online: Unpacking AI Bias and the Antidiscrimination Law Dilemma (cites this paper)" height="48"></a>
+<a href="https://oecd.ai/en/incidents/2026-07-20-2585"><img src="assets/logos/oecd.png" alt="OECD AI Incidents Monitor" title="OECD AI Incidents Monitor: AI Hiring Systems Found to Exhibit Greater Bias Than Humans" height="48"></a>
 
 We show that LLMs can spontaneously develop novel social biases about artificial demographic groups through reinforcement-style feedback — even when no inherent group differences exist. Using a sequential hiring paradigm, we find that frontier models stratify demographics far more than humans, that the effect scales with model capability, and that only explicit diversity incentivization robustly reduces it.
 
